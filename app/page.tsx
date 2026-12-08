@@ -127,7 +127,7 @@ export default function Home() {
           <div className="hero-glow" aria-hidden="true" />
           <div className="eyebrow">
             <span className="status-dot" />
-            Available for select freelance projects
+            Open to new projects
           </div>
           <RotatingHeadline />
           <div className="hero-bottom">
@@ -348,13 +348,6 @@ export default function Home() {
             target="_blank"
           >
             LinkedIn
-          </a>
-          <a
-            href="https://www.upwork.com/freelancers/~0101e19e91fdcb3443?mp_source=share"
-            rel="noreferrer"
-            target="_blank"
-          >
-            Upwork
           </a>
           <a href="https://t.me/top_v_v" rel="noreferrer" target="_blank">
             Telegram
