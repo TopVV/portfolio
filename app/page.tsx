@@ -349,6 +349,7 @@ export default function Home() {
           >
             LinkedIn
           </a>
+          <a href="https://t.me/top_v_v" rel="noreferrer" target="_blank">
             Telegram
           </a>
           <a href="/Vadym_Topchieiev_Senior_Front_End_Engineer.pdf" download>
